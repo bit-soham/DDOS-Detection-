@@ -1,0 +1,14 @@
+{
+  "n_features": 94,
+  "blend_weights": {
+    "xgb": 0.7,
+    "lgb": 0.3
+  },
+  "best_threshold": 0.6620734287428179,
+  "best_f2": 0.8828,
+  "n_train": 346033,
+  "n_val": 74150,
+  "n_test": 74150,
+  "attack_frac": 0.0566,
+  "scale_pos_weight": 16.68
+}

@@ -1,0 +1,76 @@
+# ── Large data files (too big for git) ──────────────────────────────────────
+data/flows_parquet_cicddos/
+data/flows_parquet_mawi/
+data/flows_parquet_unsbw/
+data/windows/
+data/live_stream.jsonl
+data/perf_log.jsonl
+data/sequences_*/
+data/features_cic/
+data/eda_plots/
+data/prefix_registry/
+data/ipasn.dat
+data/download.txt
+data/run_zeek_from_zips.sh
+data/*.pcap
+data/label_intervals_cic_fixed.json
+
+# Keep label intervals (small JSON, needed for training)
+!data/label_intervals.json
+
+# ── Trained model weights (all formats) ──────────────────────────────────────
+models/**/*.json
+models/**/*.pkl
+models/**/*.txt
+models/stage_a/
+models/stage_a_fixed/
+models/stage_a_new/
+models/stage_a_v2/
+models/stage_a_v3/
+models/v2/
+models/ddos_model.pkl
+models/student_model_netflow.pkl
+models/teacher_brain.pkl
+
+# Keep model metadata (small, needed to run inference)
+!models/v2_no_sf/feature_cols.json
+!models/v2_no_sf/meta.json
+
+# ── Python environment ────────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Results (generated, not source) ──────────────────────────────────────────
+results/
+logs/
+debug/
+sim_debug.txt
+sequences_summary.json
+
+# ── OS and editor files ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+
+# ── Dependency source trees ───────────────────────────────────────────────────
+pytricia-1.3.0/
+.tranco/
+top_prefix/
+
+# ── Diagnostic / scratch scripts ─────────────────────────────────────────────
+diag_*.py
+check_fixed_labels.py
+patch_registry_for_cic.py
+pipeline_trace.py
+smoke_test.py
+targets.txt
